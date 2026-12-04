@@ -1,4 +1,3 @@
-````markdown
 # 🎄 Laravel Go — Christmas GitHub Developer Card
 
 A full-stack **Laravel for Go** starter showcase built on Go's standard `net/http`, **Inertia.js + React + TypeScript**, **Tailwind CSS**, and **SQLite**.
@@ -26,7 +25,6 @@ Enter any GitHub username (or visit `/?user=username`) to generate a shareable C
   ```bash
   curl -fsSL [https://laravel.com/install.sh](https://laravel.com/install.sh) | sh
   ```
-````
 
 ### Run Locally
 
